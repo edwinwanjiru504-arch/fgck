@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample University (Chuka Style)</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f9}
+header{background:#0a6b2f;color:white;padding:25px;text-align:center}
+nav{background:#064b21;padding:12px;text-align:center}
+nav a{color:white;margin:0 10px;text-decoration:none;font-weight:bold}
+.hero{background:white;padding:40px;text-align:center}
+section{padding:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+footer{background:#064b21;color:white;text-align:center;padding:20px}
+button{background:#0a6b2f;color:white;border:none;padding:10px 18px;border-radius:6px;cursor:pointer}
+.portal{position:fixed;bottom:20px;right:20px;background:#0a6b2f;color:white;padding:12px 16px;border-radius:50px;text-decoration:none}
+input,select{width:100%;padding:8px;margin-bottom:8px}
+</style>
+</head>
+<body><header>
+<h1>Sample University</h1>
+<p>Knowledge • Integrity • Excellence</p>
+</header><nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#admissions">Admissions</a>
+<a href="#research">Research</a>
+<a href="#students">Students</a>
+<a href="#news">News</a>
+<a href="#portal">Portal</a>
+<a href="#contact">Contact</a>
+</nav><div class="hero" id="home">
+<h2>Welcome to Sample University</h2>
+<p>A centre of excellence in teaching, research and community service.</p>
+<button>Apply Online</button>
+</div><section id="about">
+<h2>About the University</h2>
+<p>The university offers quality education, innovation and research to nurture competent graduates for national and global development.</p>
+</section><section id="academics">
+<h2>Academics</h2>
+<div class="cards">
+<div class="card"><h3>Schools & Faculties</h3><p>Education, Business, Computing, Agriculture, Health Sciences</p></div>
+<div class="card"><h3>Undergraduate</h3><p>Education, Computer Science, Business, Agriculture</p></div>
+<div class="card"><h3>Postgraduate</h3><p>MBA, MEd, MSc</p></div>
+<div class="card"><h3>Library</h3><p>Digital and physical learning resources</p></div>
+</div>
+</section><section id="admissions">
+<h2>Admissions</h2>
+<div class="cards">
+<div class="card">January, May & September Intakes</div>
+<div class="card">KUCCPS & Self Sponsored</div>
+<div class="card">Diploma • Degree • Masters</div>
+</div><h3>Online Application</h3>
+<form class="card">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone">
+<select><option>Course Applying For</option><option>Bachelor of Education</option><option>Computer Science</option></select>
+<button>Submit Application</button>
+</form>
+</section><section id="research">
+<h2>Research & Innovation</h2>
+<p>The university promotes research, innovation hubs and community outreach programmes.</p>
+</section><section id="students">
+<h2>Student Services</h2>
+<div class="cards">
+<div class="card">Accommodation</div>
+<div class="card">Guidance & Counselling</div>
+<div class="card">Sports & Clubs</div>
+<div class="card">Health Services</div>
+</div>
+</section><section id="news">
+<h2>Latest News & Notices</h2>
+<div class="cards">
+<div class="card">📢 September Intake Ongoing</div>
+<div class="card">🎓 Graduation Registration Open</div>
+<div class="card">📚 Library Open Daily</div>
+</div>
+</section><section id="portal">
+<h2>Student Portal</h2>
+<div class="cards">
+<div class="card">
+<h3>Login</h3>
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="loginMsg" style="font-size:13px"></p>
+<p style="font-size:12px">Demo login → username: <b>student</b> | password: <b>1234</b></p>
+</div><div class="card" id="dashboard" style="display:none">
+<h3>Student Dashboard</h3>
+<p>Welcome! You are logged in.</p>
+<button onclick="alert('Courses registered')">Course Registration</button><br><br>
+<button onclick="alert('Fees balance: 0')">Fees Section</button><br><br>
+<button onclick="alert('Results: Available')">View Results</button>
+</div>
+</div>
+</section><section id="contact">
+<h2>Contact Us</h2>
+<p>Email: info@sampleuniversity.ac.ke</p>
+<p>Phone: +254700000000</p>
+<p>Location: Kenya</p>
+</section><footer>
+<p>© 2026 Sample University. All Rights Reserved.</p>
+</footer><a class="portal" href="#portal">Portal</a>
+
+<script>
+function login(){
+var u=document.getElementById('user').value;
+var p=document.getElementById('pass').value;
+if(u==='student' && p==='1234'){
+ document.getElementById('dashboard').style.display='block';
+ document.getElementById('loginMsg').innerHTML='Login successful';
+}else{
+ document.getElementById('loginMsg').innerHTML='Wrong username or password';
+}
+}
+</script></body>
+</html>
